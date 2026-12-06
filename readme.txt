@@ -135,6 +135,16 @@ In `resources/js/` inside the plugin, and publicly at [github.com/wpintegrations
 
 The **Logs** tab shows every delivery with the full request and response.
 
+== Screenshots ==
+
+1. Choose where submissions go: a Zoho CRM lead or a contact.
+2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms or Gravity Forms.
+3. Choose the form whose submissions go to Zoho CRM.
+4. Map the form's fields to Zoho CRM's (Last Name is required) and choose whether your Zoho workflow rules run.
+5. Every integration in one list, switched on or off with a click.
+6. The delivery log shows every record created in Zoho CRM.
+7. Settings: your Zoho CRM connection, and how long delivery logs are kept.
+
 == Changelog ==
 
 = 1.0.1 =
