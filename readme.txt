@@ -4,11 +4,11 @@ Tags: zoho crm, zoho, contact form 7, wpforms, gravity forms
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity Forms submissions to Zoho CRM as leads or contacts.
+Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms and Formidable submissions to Zoho CRM.
 
 == Description ==
 
@@ -21,13 +21,16 @@ Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity Forms subm
 * WPForms (Lite and paid editions)
 * Fluent Forms
 * Gravity Forms
+* Forminator
+* Ninja Forms
+* Formidable Forms
 
 One plugin covers them all: each integration picks a Zoho CRM record type, then a form plugin, then a form, then the Zoho fields it fills.
 
 = Why this plugin =
 
 * **Field mapping screen** — map your form's fields to the Zoho CRM fields you want filled. No renaming form fields to match Zoho.
-* **Name parts** — a WPForms, Fluent Forms or Gravity Forms name field offers first and last name separately, so they land in the right Zoho fields.
+* **Name parts** — a WPForms, Fluent Forms, Gravity Forms, Forminator or Formidable name field offers first and last name separately, so they land in the right Zoho fields.
 * **Every Zoho data centre** — accounts in the US, EU, India, Australia, Japan, Canada and other Zoho regions connect the same way; the plugin talks to your account's own region.
 * **Your own Zoho client** — you connect with a client you create in the Zoho API Console, so no third-party server ever holds your Zoho access.
 * **Doesn't hold up your form** — on hosts running PHP-FPM or LiteSpeed (most of them), delivery happens after the visitor already has their confirmation, so a slow API doesn't slow your form down.
@@ -36,7 +39,7 @@ One plugin covers them all: each integration picks a Zoho CRM record type, then 
 
 = What this free version includes =
 
-* Unlimited integrations, across all five form plugins
+* Unlimited integrations, across all eight form plugins
 * Create Leads or Contacts in Zoho CRM
 * Last Name, First Name, Email, Phone, Mobile, Company (leads), Lead Source and Description mapping
 * Run your Zoho CRM workflow rules on new records, or skip them
@@ -69,7 +72,7 @@ The bundle includes these open-source libraries:
 * Ant Design 5.29.3 (MIT) — [github.com/ant-design/ant-design](https://github.com/ant-design/ant-design)
 * Ant Design Icons 5.6.1 (MIT) — [github.com/ant-design/ant-design-icons](https://github.com/ant-design/ant-design-icons)
 
-This plugin is built by WPIntegrations and is not affiliated with, endorsed by, or sponsored by Zoho Corporation, Contact Form 7, Elementor, WPForms, Fluent Forms or Gravity Forms. All names are the trademarks of their respective owners, used here only to describe what the plugin connects.
+This plugin is built by WPIntegrations and is not affiliated with, endorsed by, or sponsored by Zoho Corporation, Contact Form 7, Elementor, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms. All names are the trademarks of their respective owners, used here only to describe what the plugin connects.
 
 = Requirements =
 
@@ -138,7 +141,7 @@ The **Logs** tab shows every delivery with the full request and response.
 == Screenshots ==
 
 1. Choose where submissions go: a Zoho CRM lead or a contact.
-2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms or Gravity Forms.
+2. Pick the form plugin: Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms or Formidable Forms.
 3. Choose the form whose submissions go to Zoho CRM.
 4. Map the form's fields to Zoho CRM's (Last Name is required) and choose whether your Zoho workflow rules run.
 5. Every integration in one list, switched on or off with a click.
@@ -146,6 +149,9 @@ The **Logs** tab shows every delivery with the full request and response.
 7. Settings: your Zoho CRM connection, and how long delivery logs are kept.
 
 == Changelog ==
+
+= 1.1.0 =
+* New form plugins: Forminator, Ninja Forms and Formidable Forms.
 
 = 1.0.1 =
 * The Pro card on the Settings page now links to the plugin's own page on wpintegrations.net.

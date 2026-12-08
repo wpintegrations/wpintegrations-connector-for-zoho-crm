@@ -39,7 +39,7 @@ delete_option( 'wpi_zcrm_recent_shapes' );
 
 // Transients: each form plugin's scan cache, the OAuth state, plus Zoho
 // field caches swept by prefix.
-foreach ( array( 'elementor', 'cf7', 'wpforms', 'fluentform', 'gravityforms' ) as $wpi_zcrm_trigger ) {
+foreach ( array( 'elementor', 'cf7', 'wpforms', 'fluentform', 'gravityforms', 'forminator', 'ninjaforms', 'formidable' ) as $wpi_zcrm_trigger ) {
 	delete_transient( 'wpi_zcrm_' . $wpi_zcrm_trigger . '_forms' );
 }
 delete_transient( 'wpi_zcrm_oauth_state' );

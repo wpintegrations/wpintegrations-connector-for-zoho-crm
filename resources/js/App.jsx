@@ -46,8 +46,8 @@ export default function App() {
             Form Connector for Zoho CRM
           </h1>
           <p style={{ color: '#646970', marginTop: 0 }}>
-            Send form submissions from Contact Form 7, Elementor Pro, WPForms, Fluent Forms and Gravity
-            Forms to Zoho CRM.
+            Send form submissions from Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity
+            Forms, Forminator, Ninja Forms and Formidable Forms to Zoho CRM.
           </p>
           {error && <Alert type="error" message={error} showIcon style={{ marginBottom: 16 }} />}
           {!meta && !error ? (

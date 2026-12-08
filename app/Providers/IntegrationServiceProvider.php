@@ -14,7 +14,10 @@ use WPIntegrations\ZohoCrmConnector\Integrations\Registry;
 use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\ContactForm7\ContactForm7Trigger;
 use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\Elementor\ElementorTrigger;
 use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\FluentForms\FluentFormsTrigger;
+use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\Formidable\FormidableTrigger;
+use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\Forminator\ForminatorTrigger;
 use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\GravityForms\GravityFormsTrigger;
+use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\NinjaForms\NinjaFormsTrigger;
 use WPIntegrations\ZohoCrmConnector\Integrations\Triggers\WPForms\WPFormsTrigger;
 
 defined( 'ABSPATH' ) || exit;
@@ -31,6 +34,9 @@ final class IntegrationServiceProvider extends ServiceProvider {
 		$registry->add_trigger( $this->app->make( WPFormsTrigger::class ) );
 		$registry->add_trigger( $this->app->make( FluentFormsTrigger::class ) );
 		$registry->add_trigger( $this->app->make( GravityFormsTrigger::class ) );
+		$registry->add_trigger( $this->app->make( ForminatorTrigger::class ) );
+		$registry->add_trigger( $this->app->make( NinjaFormsTrigger::class ) );
+		$registry->add_trigger( $this->app->make( FormidableTrigger::class ) );
 		$registry->add_action( $this->app->make( ZohoCrmLeadAction::class ) );
 		$registry->add_action( $this->app->make( ZohoCrmContactAction::class ) );
 
