@@ -4,7 +4,7 @@ Tags: zoho crm, zoho, contact form 7, wpforms, gravity forms
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -149,6 +149,9 @@ The **Logs** tab shows every delivery with the full request and response.
 7. Settings: your Zoho CRM connection, and how long delivery logs are kept.
 
 == Changelog ==
+
+= 1.1.1 =
+* Tweak: a short line in the field map, and in the log after a failed delivery, says what the Pro version adds there.
 
 = 1.1.0 =
 * New form plugins: Forminator, Ninja Forms and Formidable Forms.
