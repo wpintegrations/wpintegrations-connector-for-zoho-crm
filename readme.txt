@@ -1,6 +1,6 @@
 === WPIntegrations Form Connector for Zoho CRM ===
 Contributors: wpintegrations
-Tags: zoho crm, zoho, contact form 7, wpforms, gravity forms
+Tags: zoho crm, contact form 7, elementor, wpforms, gravity forms
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.4
@@ -8,7 +8,7 @@ Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Send Contact Form 7, Elementor Pro, WPForms, Fluent Forms, Gravity Forms, Forminator, Ninja Forms and Formidable submissions to Zoho CRM.
+Connect WordPress forms to Zoho CRM: Contact Form 7, Elementor Pro, WPForms, Gravity, Fluent, Ninja Forms and more become leads or contacts.
 
 == Description ==
 
@@ -101,6 +101,10 @@ No data is sent to WPIntegrations or any other third party. Zoho terms of servic
 The full walkthrough, Zoho API Console and Multi-DC included, is in the [getting-started guide](https://wpintegrations.net/docs/wordpress-forms-zoho-crm-getting-started/).
 
 == Frequently Asked Questions ==
+
+= How do I connect Contact Form 7, WPForms or Gravity Forms to Zoho CRM? =
+
+Connect your Zoho account on the Settings tab, create an integration, pick the form plugin and the form, then map the fields. Last Name is the only field Zoho CRM always requires. Submit the form once and check the Logs tab. The steps are the same for Elementor Pro, Fluent Forms, Forminator, Ninja Forms and Formidable Forms.
 
 = Which fields do I have to map? =
 
