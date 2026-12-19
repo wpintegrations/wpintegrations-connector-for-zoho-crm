@@ -10,6 +10,7 @@ use WPIntegrations\ZohoCrmConnector\Http\Controllers\FlowController;
 use WPIntegrations\ZohoCrmConnector\Http\Controllers\LogController;
 use WPIntegrations\ZohoCrmConnector\Http\Controllers\MetaController;
 use WPIntegrations\ZohoCrmConnector\Http\Controllers\OAuthController;
+use WPIntegrations\ZohoCrmConnector\Http\Controllers\ReviewController;
 use WPIntegrations\ZohoCrmConnector\Http\Controllers\SettingsController;
 
 defined( 'ABSPATH' ) || exit;
@@ -38,6 +39,8 @@ return static function ( WPIntegrations\ZohoCrmConnector\Http\Router $router ): 
 	$router->get( '/logs', array( LogController::class, 'index' ) );
 	$router->post( '/logs/delete', array( LogController::class, 'destroy' ) );
 	$router->post( '/logs/clear', array( LogController::class, 'clear' ) );
+
+	$router->post( '/review/dismiss', array( ReviewController::class, 'dismiss' ) );
 
 	$router->get( '/settings', array( SettingsController::class, 'show' ) );
 	$router->post( '/settings', array( SettingsController::class, 'update' ) );

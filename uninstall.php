@@ -36,6 +36,7 @@ delete_option( 'wpi_zcrm_settings' );
 delete_option( 'wpi_zcrm_version' );
 delete_option( 'wpi_zcrm_migrations' );
 delete_option( 'wpi_zcrm_recent_shapes' );
+delete_option( 'wpi_zcrm_review_dismissed' );
 
 // Transients: each form plugin's scan cache, the OAuth state, plus Zoho
 // field caches swept by prefix.

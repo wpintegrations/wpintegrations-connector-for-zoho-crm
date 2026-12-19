@@ -8,6 +8,7 @@
 namespace WPIntegrations\ZohoCrmConnector\Providers;
 
 use WPIntegrations\ZohoCrmConnector\Core\ServiceProvider;
+use WPIntegrations\ZohoCrmConnector\Services\ReviewPrompt;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -191,11 +192,12 @@ final class AdminServiceProvider extends ServiceProvider {
 
 		return 'window.wpi_zcrmBoot = ' . wp_json_encode(
 			array(
-				'restUrl' => esc_url_raw( rest_url( WPI_ZCRM_REST_NS ) ),
-				'nonce'   => wp_create_nonce( 'wp_rest' ),
-				'version' => WPI_ZCRM_VERSION,
-				'tab'     => $tab,
-				'tabUrls' => $tab_urls,
+				'restUrl'   => esc_url_raw( rest_url( WPI_ZCRM_REST_NS ) ),
+				'nonce'     => wp_create_nonce( 'wp_rest' ),
+				'version'   => WPI_ZCRM_VERSION,
+				'tab'       => $tab,
+				'tabUrls'   => $tab_urls,
+				'askReview' => $this->app->make( ReviewPrompt::class )->is_due(),
 			)
 		) . ';';
 	}
